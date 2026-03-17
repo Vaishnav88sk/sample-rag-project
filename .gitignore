@@ -1,0 +1,11 @@
+# Next.js build
+.next
+
+# Node modules
+node_modules
+
+# Environment variables
+.env.local
+
+# Zip file
+rag_tejas_project.zip
